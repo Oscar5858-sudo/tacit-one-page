@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oscar5858-sudo.github.io/tacit-one-page/sitemap.xml
