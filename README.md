@@ -44,7 +44,7 @@ Open <http://localhost:8080>.
 
 ## Deployment
 
-This is a static site. Recommended free deployment: GitHub Pages from the repository root.
+This is a static site. Configure GitHub Pages with **Deploy from a branch**, **main**, and **/ (root)**. Recommended free deployment: GitHub Pages from the repository root.
 
 In GitHub:
 
@@ -54,7 +54,7 @@ In GitHub:
 4. Select **Branch: main** and **Folder: / (root)**.
 5. Save and wait for GitHub Pages to publish.
 
-Expected URL: `https://oscar5858-sudo.github.io/tacit-one-page/`
+Expected URL after a successful Pages deployment: `https://oscar5858-sudo.github.io/tacit-one-page/`
 
 The expected URL is not claimed as live until GitHub Pages reports a successful deployment.
 
@@ -62,7 +62,7 @@ The expected URL is not claimed as live until GitHub Pages reports a successful 
 
 - `index.html` — semantic one-page content, metadata and structured data
 - `styles.css` — responsive design, CSS 3D and reduced-motion handling
-- `app.js` — menu, reveal effects and the lightweight hero field
+- `app.js` — navigation, menu, reveal effects and the lightweight hero field
 - `og.svg` — 1200×630 Open Graph artwork referencing bounty #1578
 - `favicon.svg` — site icon
 - `robots.txt` and `sitemap.xml` — basic crawl metadata
