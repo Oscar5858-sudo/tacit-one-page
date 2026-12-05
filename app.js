@@ -1,5 +1,6 @@
 (() => {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const three = document.createElement('script'); three.type = 'module'; three.src = 'three-scenes.js'; document.head.appendChild(three);
   const topbar = document.querySelector('.topbar');
   addEventListener('scroll', () => topbar.classList.toggle('scrolled', scrollY > 24), { passive: true });
   const toggle = document.querySelector('.menu-toggle');
